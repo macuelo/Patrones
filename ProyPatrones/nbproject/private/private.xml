@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/algoritmos/DijkstraStrategy.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/persistencia/CargadorDeMapas.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/persistencia/AdaptadorMapaCSV.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/persistencia/ExportadorCSV.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/App/App.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/modelo/Nodo.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/comandos/AgregarNodoCommand.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/comandos/HistorialComandos.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/persistencia/ExportadorFactory.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/modelo/Grafo.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/README.md</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/persistencia/ExportadorJSON.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/Pruebas.md</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/algoritmos/AStarStrategy.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/comandos/Comando.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/servicios/PlanificadorFacade.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/algoritmos/AlgoritmoDeRuta.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/persistencia/Exportador.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/modelo/Ruta.java</file>
+            <file>file:/C:/Users/bassf/Desktop/DISENO-PATRONES/ProyPatrones/src/modelo/Arista.java</file>
+        </group>
+    </open-files>
+</project-private>

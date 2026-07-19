@@ -1,0 +1,16 @@
+# Formato: tipo,id,x,y[,peso]
+# Nodos (ubicaciones)
+N,A,0.0,0.0
+N,B,3.0,4.0
+N,C,6.0,0.0
+N,D,3.0,-4.0
+N,E,9.0,4.0
+N,F,9.0,-4.0
+# Aristas (conexiones con peso/distancia)
+A,A,B,5.0
+A,A,D,5.0
+A,B,C,5.0
+A,B,E,7.0
+A,C,E,5.0
+A,D,F,7.0
+A,E,F,5.0
